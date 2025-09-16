@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+transformers
+torch
+speechrecognition
+python-multipart
+pandas
